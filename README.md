@@ -55,3 +55,10 @@ Keep the named pivot empties (`lean`, `torso`, `neck`, `coil`, `head`, `shoulder
 If the models fail to load, the game falls back to simple built-in shapes.
 
 ![Rivet and Gauge](blender/preview.png)
+
+## Install it on a phone
+
+The site is an installable web app (manifest, icons and a service worker), so it opens full screen like an app and works offline after the first visit.
+
+- **iPhone / iPad (Safari):** Share button, then **Add to Home Screen**.
+- **Android (Chrome):** menu (⋮), then **Install app** (or **Add to Home screen**).
