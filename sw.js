@@ -1,8 +1,8 @@
 /* Offline support and installability. Pages and the app's own files: network first, so a new
    version shows as soon as you're online; the copy saved here is used when you're not.
    Versioned libraries and fonts from CDNs: saved the first time, then served from here. */
-const CACHE = 'piston-bout-v1';
-const CORE = ["./", "index.html", "game.js", "hands.js", "net.js", "models/rivet.glb", "models/gauge.glb", "models/controller.glb", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png", "favicon-32.png"];
+const CACHE = 'piston-bout-v2';
+const CORE = ["./", "index.html", "game.js", "hands.js", "net.js", "models/rivet.glb", "models/gauge.glb", "models/controller.glb", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png", "favicon-32.png", "workshop-menu.js"];
 const CDN = /^https:\/\/(cdn\.jsdelivr\.net|cdnjs\.cloudflare\.com|unpkg\.com|fonts\.googleapis\.com|fonts\.gstatic\.com|storage\.googleapis\.com)\//;
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(CORE.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting()));
